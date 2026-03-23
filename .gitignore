@@ -1,0 +1,31 @@
+# Ambiente virtual
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Uploads
+uploads/
+!uploads/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+*.env
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
